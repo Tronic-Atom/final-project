@@ -1,0 +1,45 @@
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000000 url("https://www.spacejam.com/1996/img/bg_stars.gif")
+    repeat;
+  margin: 0;
+  padding: 10px;
+}
+
+#title {
+  color: white;
+  font-weight: 700;
+}
+#people-results {
+  background-color: rgba(255, 0, 0, 0.4);
+  color: beige;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+#people-favorites {
+  background-color: rgba(0, 255, 0, 0.4);
+  color: yellow;
+  border-radius: 50px;
+  padding: 10px;
+}
+
+h3 {
+  color: white;
+  font-size: 35px;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+div {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+label {
+  color: white;
+}
